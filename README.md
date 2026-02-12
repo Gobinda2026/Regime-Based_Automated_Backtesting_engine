@@ -1,4 +1,4 @@
-# Quant Regime-Switching Backtesting Engine
+# Regime-Based_Automated_Backtesting_engine
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![Pandas](https://img.shields.io/badge/pandas-2.0+-green.svg)](https://pandas.pydata.org/)
